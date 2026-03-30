@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 
-export type DomainRoute = 'main' | 'education' | 'clinic' | 'automation' | 'cx' | 'voicebot' | 'kax';
+export type DomainRoute = 'main' | 'education' | 'clinic' | 'automation' | 'cx' | 'voicebot' | 'kax' | 'matam';
 
 @Injectable({
   providedIn: 'root'
@@ -20,11 +20,13 @@ export class DomainService {
     'voicebot.alkhwarizmi.ai': 'voicebot',
     'voicebot.alkhwarizmi.run': 'voicebot',
     'kax.alkhwarizmi.ai': 'kax',
-    'kax.alkhwarizmi.run': 'kax'
+    'kax.alkhwarizmi.run': 'kax',
+    'matam.alkhwarizmi.ai': 'matam',
+    'matam.alkhwarizmi.run': 'matam'
   };
 
   resolveRoute(hostname: string = window.location.hostname): DomainRoute {
     const normalizedHost = hostname.toLowerCase();
-    return this.domainRouteMap[normalizedHost] ?? 'automation';
+    return this.domainRouteMap[normalizedHost] ?? 'matam';
   }
 }

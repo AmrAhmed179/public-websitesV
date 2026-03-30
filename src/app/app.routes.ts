@@ -30,6 +30,10 @@ export const routes: Routes = [
     loadChildren: () => import('./modules/kax/kax.module').then((m) => m.KaxModule)
   },
   {
+    path: 'matam',
+    loadChildren: () => import('./modules/matam/matam.module').then((m) => m.MatamModule)
+  },
+  {
     path: '',
     pathMatch: 'full',
     redirectTo: 'main'

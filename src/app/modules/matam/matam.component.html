@@ -1,0 +1,151 @@
+<nav class="nav" id="nav">
+  <ul class="nav-links">
+    <li><a href="#platform" (click)="scrollToSection($event, 'platform')">المنصة</a></li>
+    <li><a href="#engagement" (click)="scrollToSection($event, 'engagement')">التفاعل</a></li>
+    <li><a href="#orders" (click)="scrollToSection($event, 'orders')">الطلبات</a></li>
+    <li><a href="#analytics" (click)="scrollToSection($event, 'analytics')">التحليلات</a></li>
+    <li><a class="nav-cta" href="#cta" (click)="scrollToSection($event, 'cta')">اطلب عرضًا</a></li>
+  </ul>
+  <a class="nav-brand" href="#top" (click)="scrollToSection($event, 'top')">
+    <div class="nav-mark">خ</div>
+    <span class="nav-name">الخوارزمي<span>.ai</span></span>
+  </a>
+</nav>
+
+<div id="top" class="theApp-body mb-5">
+  <section data-sal="slide-up" data-sal-delay="200" class="pt-xl hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container">
+      <div class="row align-items-center hero-grid">
+        <div data-sal="slide-up" data-sal-delay="400" class="col-md-6">
+          <div class="hero-container">
+            <div class="hero-content">
+              <h1 class="title">حوّل تطبيقات المحادثة مثل واتساب إلى قناة مبيعات وتسويق ذكية</h1>
+              <p class="subtitle">
+                الوكيل الذكي من <strong>FoodAgent</strong> يحوّل كل تفاعل عبر تطبيقات المحادثة مثل واتساب إلى مبيعات وتجربة لا تُنسى، ويجمع كل احتياجات مطعمك في منصة ذكية واحدة!
+              </p>
+              <div data-sal="slide-up" data-sal-delay="400" class="buttons">
+                <button class="btn primary">ابدأ الآن مجانًا</button>
+                <button class="btn secondary">شاهد العرض التوضيحي</button>
+              </div>
+              <div data-sal="slide-up" data-sal-delay="400" class="stats">
+                <div class="stat"><span class="number">+40%</span><span class="label">زيادة في التحويل</span></div>
+                <div class="stat"><span class="number">+30%</span><span class="label">قيمة العميل</span></div>
+                <div class="stat"><span class="number">-50%</span><span class="label">تكلفة العمليات</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 order-sm">
+          <div class="intro-img intro-img-card">
+            <img data-sal="slide-up" data-sal-delay="400" src="/assets/images/matamPhoto.png" class="rounded-lg" alt="صورة توضيحية لمنصة FoodAgent لإدارة المطاعم">
+          </div>
+          <div class="mb-lg d-md-none"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platform" class="platform-combined container">
+    <div data-sal="slide-up" data-sal-delay="200" class="platform-big-card">
+      <div data-sal="zoom-in" data-sal-delay="250" class="platform-icon">
+        <svg width="50" height="50" viewBox="0 0 24 24" fill="none"><path fill="#67ca15" d="M3 3h18v2H3V3zm2 4h14v2H5V7zm-2 4h18v2H3v-2zm4 4h10v2H7v-2zm-4 4h18v2H3v-2z"></path></svg>
+      </div>
+      <h2 class="platform-title">منصة متكاملة لإدارة مطعمك</h2>
+      <p class="platform-text">
+        حوّل تطبيقات المحادثة مثل واتساب إلى قناة بيع ذكية وقوية من خلال الوكيل الذكي من <strong>FoodAgent</strong>، الذي يدير الطلبات والدفع والتسويق، ويتفاعل مع العملاء بالعربية والإنجليزية بأسلوب طبيعي.
+      </p>
+      <p class="platform-text">
+        بالإضافة إلى ذلك تجمع <strong>FoodAgent</strong> كل احتياجات مطعمك في منصة واحدة: إدارة الطلبات، التفاعل المباشر، تحليلات الأداء، وهندسة قوائم الطعام بالذكاء الاصطناعي.
+      </p>
+    </div>
+
+    <div data-sal="slide-up" data-sal-delay="200" class="cards-header">
+      <h2 class="cards-title">الوكيل الذكي</h2>
+      <p class="cards-subtitle">تجربة طلب سلسة وفورية للعملاء دون الحاجة لأي تطبيق إضافي، مع دعم كامل للعربية والإنجليزية.</p>
+    </div>
+    <div class="cards-grid">
+      <div data-sal="zoom-in" data-sal-delay="250" class="card"><h3>تواصل حواري مباشر</h3><p>يتفاعل مع العملاء بأسلوب طبيعي، مما يجعل تجربة الطلب أكثر ودية وشخصية.</p></div>
+      <div data-sal="zoom-in" data-sal-delay="300" class="card"><h3>استقبال الطلبات بسرعة</h3><p>يقترح الأطباق الأنسب لكل عميل ويطبق الخصومات والعروض تلقائيًا.</p></div>
+      <div data-sal="zoom-in" data-sal-delay="350" class="card"><h3>إتمام الدفع وتتبع التوصيل</h3><p>يتيح الدفع بسهولة ويتابع الطلب حتى وصوله للعميل.</p></div>
+      <div data-sal="zoom-in" data-sal-delay="400" class="card"><h3>توصيات شخصية</h3><p>يتعلم الوكيل من سلوك كل عميل لتقديم تجربة مخصصة تزيد رضا العملاء وولائهم.</p></div>
+      <div data-sal="zoom-in" data-sal-delay="450" class="card"><h3>زيادة المبيعات وتحفيز العروض</h3><p>كل تفاعل يتحول إلى فرصة لتعزيز المبيعات وتنشيط العروض وتحويل كل طلب إلى تجربة استثنائية.</p></div>
+    </div>
+  </section>
+
+  <section id="engagement" data-sal="slide-up" data-sal-delay="200" class="customer-engagement container">
+    <div data-sal="slide-up" data-sal-delay="200" class="cards-header">
+      <h2 class="cards-title">التفاعل مع العملاء</h2>
+      <p class="cards-subtitle">حلول ذكية لبناء علاقات قوية مع العملاء وتعزيز الولاء.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card"><h3>امتلاك كامل للعملاء وبياناتهم</h3><p>بيانات العملاء محفوظة لدى المطعم، ما يمكّنك من التواصل المباشر وتخصيص العروض.</p></div>
+      <div class="card"><h3>دردشة ذكية فورية</h3><p>الوكيل يرد تلقائيًا بأسلوب طبيعي، مع فهم سياق المحادثة وتقديم اقتراحات دقيقة.</p></div>
+      <div class="card"><h3>دردشة حية لخدمة العملاء</h3><p>إمكانية التحويل بسهولة إلى الدعم البشري عند الحاجة.</p></div>
+      <div class="card"><h3>حملات ترويجية ذكية</h3><p>إنشاء وإرسال عروض مخصصة لكل عميل بناءً على سلوكهم وتفضيلاتهم السابقة.</p></div>
+      <div class="card"><h3>قياس رضا العملاء تلقائيًا</h3><p>تحليل التعليقات والتقييمات لاكتشاف فرص التحسين وتحسين تجربة كل عميل.</p></div>
+      <div class="card"><h3>إدارة الشكاوى بكفاءة</h3><p>توثيق الشكاوى، تتبّع حالتها، وتنبيه الفريق تلقائيًا لضمان سرعة الحل.</p></div>
+    </div>
+  </section>
+
+  <section class="menu-engineering container">
+    <div class="cards-header"><h2 class="cards-title">إدارة هندسة قوائم الطعام</h2><p class="cards-subtitle">قوائم طعام ذكية ومتطورة تُحدث وتُحسَّن بذكاء لزيادة المبيعات والأرباح.</p></div>
+    <div class="cards-grid">
+      <div class="card"><h3>تحديث فوري وديناميكي للقوائم</h3><p>إضافة أو تعديل الأطباق والأسعار والعروض بسرعة مع مزامنة تلقائية عبر الفروع والمنصات.</p></div>
+      <div class="card"><h3>توصيات ذكية للأطباق</h3><p>يقترح الوكيل الأطباق الأكثر شعبية وربحية لكل فرع وفق سلوك العملاء والمبيعات السابقة.</p></div>
+      <div class="card"><h3>تنظيم القوائم بشكل استراتيجي</h3><p>ترتيب وتصنيف الأطباق بطريقة تعزز تجربة الطلب وتسهل اختيار العميل.</p></div>
+      <div class="card"><h3>تحليل الأداء والتعديل الذكي</h3><p>متابعة أداء كل طبق واقتراح تغييرات أو عروض ترويجية لتحسين المبيعات.</p></div>
+    </div>
+  </section>
+
+  <section id="orders" class="order-management container">
+    <div class="cards-header"><h2 class="cards-title">إدارة الطلبات</h2><p class="cards-subtitle">إدارة طلبات ذكية وفعالة من استلام الطلب حتى التوصيل.</p></div>
+    <div class="cards-grid">
+      <div class="card"><h3>التوصيل المتكامل</h3><p>يربط الطلبات مباشرة مع شركات التوصيل لضمان وصول سريع وموثوق.</p></div>
+      <div class="card"><h3>تتبع فوري ودقيق لكل طلب</h3><p>مراقبة الطلبات من لحظة الاستلام حتى التسليم لضمان تجربة سلسة للعملاء.</p></div>
+      <div class="card"><h3>تنظيم ذكي للعمليات التشغيلية</h3><p>يقلل الأخطاء ويعزز الكفاءة عبر إدارة كل مرحلة بالذكاء الاصطناعي.</p></div>
+      <div class="card"><h3>تخصيص ديناميكي لمراحل الطلب</h3><p>تعديل مسار الطلبات وفق احتياجات المطعم وسلوك العملاء بسهولة.</p></div>
+      <div class="card"><h3>تحسين مستمر تلقائي</h3><p>التعلم من البيانات السابقة لتقديم قرارات تشغيلية أسرع وأكثر دقة.</p></div>
+      <div class="card"><h3>تكامل مع منصات الدفع</h3><p>دعم جميع طرق الدفع الرقمية لتسهيل الدفع الفوري وتأمين تجربة سلسة.</p></div>
+    </div>
+  </section>
+
+  <section id="analytics" class="smart-analytics container">
+    <div class="cards-header"><h2 class="cards-title">التحليلات الذكية</h2><p class="cards-subtitle">قرارات مدعومة بالبيانات لزيادة الأرباح.</p></div>
+    <div class="cards-grid analytics-grid">
+      <div class="card"><h3>تحليل شامل للبيانات</h3><p>جمع بيانات الطلبات وسلوك العملاء والأداء التشغيلي والمالي.</p></div>
+      <div class="card"><h3>توصيات قابلة للتنفيذ</h3><p>اقتراح استراتيجيات لتعزيز المبيعات وتحسين العروض وإدارة التكاليف.</p></div>
+      <div class="card"><h3>اتخاذ قرارات ذكية</h3><p>تمكين اتخاذ قرارات تشغيلية ومالية وتسويقية مدعومة بالذكاء الاصطناعي.</p></div>
+      <div class="card"><h3>تحسين الأداء المستمر</h3><p>التعلم من البيانات التشغيلية والمالية لتقديم رؤى دقيقة.</p></div>
+    </div>
+  </section>
+
+  <section data-sal="slide-up" data-sal-delay="200" class="roi-section container">
+    <div class="cards-header"><h2 class="cards-title">العائد على الاستثمار</h2><p class="cards-subtitle">نتائج ملموسة وقابلة للقياس.</p></div>
+    <div class="cards-grid roi-grid">
+      <div class="card roi-card"><h3>25% - 40%</h3><p>زيادة معدل التحويل مقارنة بالطرق التقليدية</p></div>
+      <div class="card roi-card"><h3>+30%</h3><p>ارتفاع قيمة العميل مدى الحياة بفضل التوصيات الذكية</p></div>
+      <div class="card roi-card"><h3>20% - 35%</h3><p>زيادة المبيعات من الحملات التسويقية الذكية</p></div>
+      <div class="card roi-card"><h3>-50%</h3><p>توفير في تكاليف خدمة العملاء بفضل الردود التلقائية</p></div>
+      <div class="card roi-card"><h3>2x - 4x</h3><p>كل 1 ريال يولّد 2–4 ريال مبيعات إضافية</p></div>
+    </div>
+  </section>
+
+  <section id="cta" data-sal="slide-up" data-sal-delay="200" class="cta-section container">
+    <h2 data-sal="slide-up" data-sal-delay="250" class="cta-title">جاهز لتحويل مطعمك؟</h2>
+    <p data-sal="fade" data-sal-delay="300" class="cta-subtitle">ابدأ مع <strong>FoodAgent</strong> اليوم واستمتع بتجربة مجانية كاملة</p>
+    <div data-sal="zoom-in" data-sal-delay="350" class="cta-buttons">
+      <button class="btn cta-primary">ابدأ الآن مجانًا</button>
+      <button class="btn cta-secondary">تحدث مع خبير</button>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="container">
+    <p style="margin-bottom:6px"><a href="https://alkhwarizmi.ai">الخوارزمي</a> — FoodAgent · Restaurant AI Platform</p>
+    <p style="font-size:12px;color:rgba(255,255,255,.2)">© 2026 الخوارزمي. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
