@@ -14,7 +14,7 @@ export class ClinicComponent implements OnInit, AfterViewInit, OnDestroy {
   private scriptElement: HTMLScriptElement | null = null;
 
   ngOnInit(): void {
-    this.titleService.setTitle("AI Clinic | Ø§Ù„Ø®ÙˆØ§Ø±Ø²Ù…ÙŠ â€” ÙØ±ÙŠÙ‚ Ø·Ø¨ÙŠ Ø§ÙØªØ±Ø§Ø¶ÙŠ ÙŠÙØ´ØºÙ‘Ù„ Ø±Ø­Ù„Ø© Ø§Ù„Ù…Ø±ÙŠØ¶");
+    this.titleService.setTitle("AI Clinic | الخوارزمي — فريق طبي ذكي يدير رحلة المريض كاملة");
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }

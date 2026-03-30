@@ -14,7 +14,7 @@ export class CxComponent implements OnInit, AfterViewInit, OnDestroy {
   private scriptElement: HTMLScriptElement | null = null;
 
   ngOnInit(): void {
-    this.titleService.setTitle("CX Suite | Ø§Ù„Ø®ÙˆØ§Ø±Ø²Ù…ÙŠ â€” Ù…Ù†ØµØ© ØªØ¬Ø±Ø¨Ø© Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø§Ù„Ù…ÙˆØ­Ø¯Ø©");
+    this.titleService.setTitle("CX Suite | الخوارزمي — منصة تجربة عملاء موحدة وذكية");
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }

@@ -14,7 +14,7 @@ export class VoicebotComponent implements OnInit, AfterViewInit, OnDestroy {
   private scriptElement: HTMLScriptElement | null = null;
 
   ngOnInit(): void {
-    this.titleService.setTitle("Vocal Arabia | Ø§Ù„Ø®ÙˆØ§Ø±Ø²Ù…ÙŠ â€” ÙˆØ§Ø¬Ù‡Ø§Øª ØµÙˆØªÙŠØ© ØªÙÙ‡Ù…ØŒ ØªØ³ØªØ¬ÙŠØ¨ØŒ ÙˆØªÙÙ†ÙÙ‘Ø°");
+    this.titleService.setTitle("Voice Bot | الخوارزمي — واجهات صوتية ذكية: تفهم، تستجيب، وتنفذ");
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }

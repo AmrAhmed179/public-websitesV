@@ -14,7 +14,7 @@ export class MainComponent implements OnInit, AfterViewInit, OnDestroy {
   private scriptElement: HTMLScriptElement | null = null;
 
   ngOnInit(): void {
-    this.titleService.setTitle("Ø§Ù„Ø®ÙˆØ§Ø±Ø²Ù…ÙŠ | ÙˆÙƒÙ„Ø§Ø¡ Ø°ÙƒØ§Ø¡ Ø§ØµØ·Ù†Ø§Ø¹ÙŠ Ù„Ù‚Ø·Ø§Ø¹Ùƒ");
+    this.titleService.setTitle("الخوارزمي | وكلاء ذكاء اصطناعي متخصصون لقطاعك");
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }

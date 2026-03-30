@@ -14,7 +14,7 @@ export class KaxComponent implements OnInit, AfterViewInit, OnDestroy {
   private scriptElement: HTMLScriptElement | null = null;
 
   ngOnInit(): void {
-    this.titleService.setTitle("KAX & Lead Management | Ø§Ù„Ø®ÙˆØ§Ø±Ø²Ù…ÙŠ â€” Ù…Ù† Ø§Ù„ÙˆØ¹ÙŠ Ø¥Ù„Ù‰ Ø§Ù„ØªØ­ÙˆÙŠÙ„");
+    this.titleService.setTitle("KAX | Lead Management — الخوارزمي | من الوعي إلى التحويل");
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }

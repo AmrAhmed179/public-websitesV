@@ -14,7 +14,7 @@ export class EducationComponent implements OnInit, AfterViewInit, OnDestroy {
   private scriptElement: HTMLScriptElement | null = null;
 
   ngOnInit(): void {
-    this.titleService.setTitle("Ø§Ù„Ø®ÙˆØ§Ø±Ø²Ù…ÙŠ Ù„Ù„Ø­Ù„ÙˆÙ„ Ø§Ù„ØªØ¹Ù„ÙŠÙ…ÙŠØ© | SchoolChat Â· AI-First LMS Â· UniChat");
+    this.titleService.setTitle("SchoolChat · AI-First LMS · UniChat | الخوارزمي — حلول تعليمية مدعومة بالذكاء الاصطناعي");
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }
