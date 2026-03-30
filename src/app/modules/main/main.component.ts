@@ -36,4 +36,3 @@ export class MainComponent implements OnInit, AfterViewInit, OnDestroy {
 }
 
 
-
