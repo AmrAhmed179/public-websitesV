@@ -40,7 +40,19 @@ export class KaxComponent implements OnInit, AfterViewInit, OnDestroy {
     this.cleanupNavHandlers = [];
   }
 
+scrollToSection(event: Event, sectionId: string): void {
+    event.preventDefault();
+    const section = document.getElementById(sectionId);
+    if (!section) {
+      return;
+    }
 
+    const targetY = section.getBoundingClientRect().top + window.scrollY - this.navOffset;
+    window.scrollTo({
+      top: Math.max(0, targetY),
+      behavior: 'smooth'
+    });
+  }
   private bindHeaderScrollLinks(): void {
     const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.nav a[href^="#"], .navbar a[href^="#"]'));
 

@@ -30,6 +30,19 @@ export class CxComponent implements OnInit, AfterViewInit, OnDestroy {
     this.bindHeaderScrollLinks();
   }
 
+  scrollToSection(event: Event, sectionId: string): void {
+    event.preventDefault();
+    const section = document.getElementById(sectionId);
+    if (!section) {
+      return;
+    }
+
+    const targetY = section.getBoundingClientRect().top + window.scrollY - this.navOffset;
+    window.scrollTo({
+      top: Math.max(0, targetY),
+      behavior: 'smooth'
+    });
+  }
   ngOnDestroy(): void {
     if (this.scriptElement) {
       this.renderer.removeChild(document.body, this.scriptElement);

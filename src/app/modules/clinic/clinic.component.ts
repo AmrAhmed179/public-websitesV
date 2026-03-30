@@ -20,7 +20,19 @@ export class ClinicComponent implements OnInit, AfterViewInit, OnDestroy {
     document.documentElement.lang = "ar";
     document.documentElement.dir = "rtl";
   }
+scrollToSection(event: Event, sectionId: string): void {
+    event.preventDefault();
+    const section = document.getElementById(sectionId);
+    if (!section) {
+      return;
+    }
 
+    const targetY = section.getBoundingClientRect().top + window.scrollY - this.navOffset;
+    window.scrollTo({
+      top: Math.max(0, targetY),
+      behavior: 'smooth'
+    });
+  }
   ngAfterViewInit(): void {
     const scriptElement = this.renderer.createElement('script') as HTMLScriptElement;
     scriptElement.type = 'text/javascript';
