@@ -1,0 +1,330 @@
+<nav class="nav" id="nav">
+  <ul class="nav-links">
+    <li><a href="#modules">المنتجات</a></li>
+    <li><a href="#ai-agents">AI Agents</a></li>
+    <li><a href="#messaging">Messaging</a></li>
+    <li><a href="#xm">Experience</a></li>
+    <li><a href="#integration">التكامل</a></li>
+    <li><a class="nav-cta" href="#cta">اطلب عرضاً</a></li>
+  </ul>
+  <a class="nav-brand" href="#">
+    <div class="nav-mark">خ</div>
+    <span class="nav-name">الخوارزمي<span>.ai</span></span>
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hg1"></div><div class="hg2"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="ey">CX Suite · تجربة العملاء</div>
+      <h1 class="hero-h1">حوّل تواصلك مع عملائك<br>إلى تجربة <span class="b">ذكية</span><br>ومتكاملة <span class="g">في مكان واحد</span></h1>
+      <p class="hero-desc">منصة CX موحدة تجمع AI Agents للمحادثات الذكية، Messaging Platform لإدارة الحملات والتواصل المباشر، وExperience Management لقياس الرضا وإعادة الاستهداف — كل ذلك في منصة واحدة مترابطة.</p>
+      <div class="hero-actions">
+        <a class="btn-p" href="#cta">اطلب عرضاً توضيحياً</a>
+        <a class="btn-s" href="#modules">استكشف المنتجات</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item">AI Agents + Messaging + XM</div>
+        <div class="trust-item">Omnichannel موحد</div>
+        <div class="trust-item">تكامل مع أي نظام</div>
+        <div class="trust-item">BIC للتواصل الفوري</div>
+      </div>
+    </div>
+
+    <!-- Platform Preview -->
+    <div class="platform-preview">
+      <div class="pp-topbar">
+        <span style="font-size:16px">📊</span>
+        <span class="pp-title">CX Suite — لوحة التحكم</span>
+        <div class="pp-live">● مباشر</div>
+      </div>
+      <div class="pp-tabs">
+        <div class="pp-tab active" onclick="switchPreview('conv',this)">المحادثات</div>
+        <div class="pp-tab" onclick="switchPreview('camp',this)">الحملات</div>
+        <div class="pp-tab" onclick="switchPreview('metrics',this)">المؤشرات</div>
+      </div>
+      <div class="pp-body">
+        <div class="tab-pane active" id="prev-conv">
+          <div class="pb"><div class="pb-av">👤</div><div class="pb-t">أريد معرفة حالة طلبي رقم 4521</div></div>
+          <div class="pb o"><div class="pb-av" style="background:var(--blue)">🤖</div><div class="pb-t">طلبك #4521 في مرحلة التوصيل — يصل خلال ساعتين. هل تريد تفاصيل أكثر؟</div></div>
+          <div class="pb"><div class="pb-av">👤</div><div class="pb-t">نعم وأريد تغيير العنوان</div></div>
+          <div class="pb o"><div class="pb-av" style="background:var(--blue)">🤖</div><div class="pb-t">✅ تم تحديث عنوان التوصيل. سيتم تطبيق التغيير فوراً.</div></div>
+          <div class="mini-kpi">
+            <div class="mk"><div class="mk-n">94%</div><div class="mk-l">دقة الحل الأول</div></div>
+            <div class="mk"><div class="mk-n">&lt;45ث</div><div class="mk-l">متوسط الرد</div></div>
+            <div class="mk"><div class="mk-n">2,840</div><div class="mk-l">محادثة اليوم</div></div>
+          </div>
+        </div>
+        <div class="tab-pane" id="prev-camp">
+          <div class="camp-item"><div class="ci-dot" style="background:#22c55e"></div><div class="ci-name">حملة رمضان — واتساب</div><div class="ci-stat">12,400 مرسل</div><div class="ci-badge" style="background:rgba(34,197,94,.1);color:#16a34a">68% فتح</div></div>
+          <div class="camp-item"><div class="ci-dot" style="background:#3b82f6"></div><div class="ci-name">حملة العملاء الجدد</div><div class="ci-stat">5,200 مرسل</div><div class="ci-badge" style="background:rgba(59,130,246,.1);color:#2563eb">نشطة</div></div>
+          <div class="camp-item"><div class="ci-dot" style="background:#f59e0b"></div><div class="ci-name">إعادة استهداف — منتهية السلة</div><div class="ci-stat">890 مرسل</div><div class="ci-badge" style="background:rgba(245,158,11,.1);color:#d97706">42% تحويل</div></div>
+          <div class="mini-kpi">
+            <div class="mk"><div class="mk-n">3</div><div class="mk-l">حملات نشطة</div></div>
+            <div class="mk"><div class="mk-n">18.5K</div><div class="mk-l">مرسل إجمالي</div></div>
+            <div class="mk"><div class="mk-n">+34%</div><div class="mk-l">معدل التحويل</div></div>
+          </div>
+        </div>
+        <div class="tab-pane" id="prev-metrics">
+          <div class="prog-item"><div class="prog-label"><span>NPS — صافي الترويج</span><span>72</span></div><div class="prog-bar"><div class="prog-fill" style="width:72%;background:var(--blue)"></div></div></div>
+          <div class="prog-item"><div class="prog-label"><span>CSAT — رضا العملاء</span><span>89%</span></div><div class="prog-bar"><div class="prog-fill" style="width:89%;background:#22c55e"></div></div></div>
+          <div class="prog-item"><div class="prog-label"><span>CES — جهد العميل</span><span>81%</span></div><div class="prog-bar"><div class="prog-fill" style="width:81%;background:#06b6d4"></div></div></div>
+          <div class="prog-item"><div class="prog-label"><span>FCR — حل أول اتصال</span><span>76%</span></div><div class="prog-bar"><div class="prog-fill" style="width:76%;background:#f59e0b"></div></div></div>
+          <div class="mini-kpi">
+            <div class="mk"><div class="mk-n">4,200</div><div class="mk-l">استبيان هذا الشهر</div></div>
+            <div class="mk"><div class="mk-n">78%</div><div class="mk-l">معدل الاستجابة</div></div>
+            <div class="mk"><div class="mk-n">+12%</div><div class="mk-l">تحسن المؤشرات</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES OVERVIEW -->
+<section id="modules" class="sec">
+  <div class="container">
+    <div class="sec-head fu">
+      <div class="tag">منتجات CX Suite</div>
+      <h2 class="h2">ثلاثة منتجات + BIC —<br><span class="b">منظومة تجربة عملاء كاملة</span></h2>
+      <p class="subtitle">كل منتج يعمل وحده، والأربعة معاً يكوّنون رحلة عميل مترابطة من أول تواصل حتى ما بعد الخدمة.</p>
+    </div>
+
+    <div class="modules-nav fu">
+      <div class="mod-pill active" onclick="showModule('agents',this)">
+        <div class="mp-icon">🤖</div>
+        <div><div class="mp-name">AI Agents Chatbot</div><div class="mp-sub">محادثات تنفّذ المهام</div></div>
+      </div>
+      <div class="mod-pill" onclick="showModule('messaging',this)">
+        <div class="mp-icon">📢</div>
+        <div><div class="mp-name">Messaging Platform</div><div class="mp-sub">حملات وتواصل مباشر</div></div>
+      </div>
+      <div class="mod-pill" onclick="showModule('xm',this)">
+        <div class="mp-icon">📊</div>
+        <div><div class="mp-name">Experience Management</div><div class="mp-sub">قياس الرضا والتجربة</div></div>
+      </div>
+      <div class="mod-pill" onclick="showModule('bic',this)">
+        <div class="mp-icon">🔗</div>
+        <div><div class="mp-name">BIC</div><div class="mp-sub">ربط العملاء بالوكلاء</div></div>
+      </div>
+    </div>
+
+    <!-- AI AGENTS -->
+    <div id="mod-agents" class="mod-detail show fu" id="ai-agents">
+      <div class="md-text">
+        <div class="tag">AI Agents Chatbot</div>
+        <h3>محادثات ذكية تنفّذ المهام — لا تُجيب فقط</h3>
+        <p>AI Agents تمنح عملاءك تجربة محادثة ذكية وطبيعية عبر نفس القنوات التي يستخدمونها يومياً — وتنفّذ المهام فعلياً داخل المحادثة نفسها.</p>
+        <ul class="md-list">
+          <li>البيع والترويج للمنتجات والخدمات داخل المحادثة</li>
+          <li>إدارة الطلبات ومتابعة حالتها في الوقت الفعلي</li>
+          <li>حجز المواعيد وتأكيدها وإعادة جدولتها</li>
+          <li>الإجابة عن الاستفسارات المتكررة والمتخصصة</li>
+          <li>توجيه المستخدم للإجراء المناسب بسرعة</li>
+          <li>إدارة عمليات الدفع ضمن رحلة العميل</li>
+        </ul>
+        <div style="background:var(--blue-l);border-radius:var(--r-sm);padding:16px;border-right:3px solid var(--blue)">
+          <div style="font-size:14px;color:var(--gray-700);line-height:1.7;font-style:italic">"المحادثة تتحول إلى قناة فعلية للبيع، الحجز، الطلب، والدفع — لا مجرد ردود عامة."</div>
+        </div>
+      </div>
+      <div class="md-visual">
+        <div class="mv-header" style="background:var(--blue)"><span style="font-size:16px">🤖</span><span class="mv-title">AI Agent — متجر إلكتروني</span></div>
+        <div class="mv-body">
+          <div class="cb"><div class="cb-av" style="background:#eef3fa">👤</div><div class="cb-t">كم سعر الجاكيت الرياضي الأزرق؟</div></div>
+          <div class="cb o"><div class="cb-av" style="background:var(--blue)">🤖</div><div class="cb-t">الجاكيت الرياضي الأزرق بـ 249 ريال. هل تريد إضافته للسلة؟</div></div>
+          <div class="cb"><div class="cb-av" style="background:#eef3fa">👤</div><div class="cb-t">نعم، مقاس XL</div></div>
+          <div class="cb o"><div class="cb-av" style="background:var(--blue)">🤖</div><div class="cb-t">✅ تمت الإضافة! هل تريد الدفع الآن؟ يمكنك الدفع بـ مدى أو Apple Pay مباشرة هنا.</div></div>
+          <div class="stat-grid">
+            <div class="sc"><div class="sc-n">+38%</div><div class="sc-l">ارتفاع المبيعات</div></div>
+            <div class="sc"><div class="sc-n">-60%</div><div class="sc-l">تخفيض استفسارات الدعم</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MESSAGING -->
+    <div id="mod-messaging" class="mod-detail">
+      <div class="md-text">
+        <div class="tag">Messaging Platform</div>
+        <h3>مركز موحد للحملات والتواصل المباشر</h3>
+        <p>منصة مراسلة متكاملة تضمن بقاء مؤسستك على تواصل دائم مع جمهورها وعملائها عبر قنوات التواصل المختلفة — استباقياً وتفاعلياً.</p>
+        <ul class="md-list">
+          <li>إنشاء وإرسال الحملات الدعائية بجميع أنواعها</li>
+          <li>رسائل نصية ثابتة أو رسائل تحتوي على وسائط</li>
+          <li>رسائل تفاعلية لرفع معدلات المشاركة والاستجابة</li>
+          <li>متابعة نتائج الحملات وتحليل أدائها بشكل لحظي</li>
+          <li>إدارة فرق Live Chat بكاملها: مواعيد، توزيع، جودة، KPIs</li>
+          <li>تجربة Omnichannel موحدة من نقطة مركزية واحدة</li>
+        </ul>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px">
+          <div style="background:var(--blue-l);border-radius:var(--r-sm);padding:12px;text-align:center;border:1px solid rgba(26,109,181,.15)"><div style="font-size:20px;margin-bottom:6px">📈</div><div style="font-size:12px;font-weight:700;color:var(--blue)">رفع معدلات التحويل</div></div>
+          <div style="background:var(--green-l);border-radius:var(--r-sm);padding:12px;text-align:center;border:1px solid rgba(91,184,93,.15)"><div style="font-size:20px;margin-bottom:6px">⚡</div><div style="font-size:12px;font-weight:700;color:var(--green)">استجابة أسرع</div></div>
+        </div>
+      </div>
+      <div class="md-visual">
+        <div class="mv-header" style="background:#7c3aed"><span style="font-size:16px">📢</span><span class="mv-title">Messaging Platform — الحملات</span></div>
+        <div class="mv-body">
+          <div style="font-size:11px;font-weight:700;color:var(--gray-600);margin-bottom:4px">الحملات النشطة</div>
+          <div class="campaign-row"><div class="cr-dot" style="background:#22c55e"></div><div class="cr-name">عرض نهاية الموسم</div><div class="cr-stat">24,000 مستهدف</div><div class="cr-badge" style="background:rgba(34,197,94,.1);color:#16a34a">71% فتح</div></div>
+          <div class="campaign-row"><div class="cr-dot" style="background:#3b82f6"></div><div class="cr-name">رسالة ترحيب — عملاء جدد</div><div class="cr-stat">1,840 مرسل</div><div class="cr-badge" style="background:rgba(59,130,246,.1);color:#2563eb">نشطة</div></div>
+          <div class="campaign-row"><div class="cr-dot" style="background:#f59e0b"></div><div class="cr-name">استرداد السلة المتروكة</div><div class="cr-stat">460 مرسل</div><div class="cr-badge" style="background:rgba(245,158,11,.1);color:#d97706">38% تحويل</div></div>
+          <div style="background:var(--gray-100);border-radius:var(--r-sm);padding:12px;border:1px solid var(--gray-200);margin-top:4px">
+            <div style="font-size:11px;font-weight:700;color:var(--gray-600);margin-bottom:6px">وكلاء Live Chat الآن</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <div style="background:#fff;border:1px solid var(--gray-200);border-radius:100px;padding:4px 10px;font-size:11px;font-weight:600;color:var(--gray-700);display:flex;align-items:center;gap:5px"><span style="color:#22c55e;font-size:8px">●</span>سارة — 4 محادثات</div>
+              <div style="background:#fff;border:1px solid var(--gray-200);border-radius:100px;padding:4px 10px;font-size:11px;font-weight:600;color:var(--gray-700);display:flex;align-items:center;gap:5px"><span style="color:#22c55e;font-size:8px">●</span>أحمد — 2 محادثة</div>
+              <div style="background:#fff;border:1px solid var(--gray-200);border-radius:100px;padding:4px 10px;font-size:11px;font-weight:600;color:var(--gray-700);display:flex;align-items:center;gap:5px"><span style="color:#f59e0b;font-size:8px">●</span>نورا — مشغولة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- XM -->
+    <div id="mod-xm" class="mod-detail">
+      <div class="md-text">
+        <div class="tag">Experience Management</div>
+        <h3>قِس تجربة عملائك — ثم أعد استهدافهم بذكاء</h3>
+        <p>أدوات متقدمة لفهم العميل وقياس تجربته وتحسينها باستمرار — تحوّل الآراء والتفاعل إلى مؤشرات قابلة للقياس وقرارات أسرع وأدق.</p>
+        <ul class="md-list">
+          <li>استبيانات NPS وCES وCSTAT بطريقة محادثية سهلة</li>
+          <li>نماذج قياس الرأي والأسئلة المعيارية</li>
+          <li>تحليل الردود وتتبع الأداء بمرور الوقت</li>
+          <li>تصدير التقارير للاستفادة منها في اتخاذ القرار</li>
+          <li>إعادة استهداف شرائح بناءً على التفاعل والسلوك</li>
+          <li>حملات أكثر دقة وفعالية بناءً على بيانات حقيقية</li>
+        </ul>
+      </div>
+      <div class="md-visual">
+        <div class="mv-header" style="background:#0891b2"><span style="font-size:16px">📊</span><span class="mv-title">Experience Management</span></div>
+        <div class="mv-body">
+          <div class="survey-item">
+            <div class="si-q">كيف تقيّم تجربتك مع خدمة العملاء؟</div>
+            <div class="si-options">
+              <div class="si-opt">😞 سيئة</div>
+              <div class="si-opt">😐 مقبولة</div>
+              <div class="si-opt sel">😊 جيدة</div>
+              <div class="si-opt">🤩 ممتازة</div>
+            </div>
+          </div>
+          <div style="background:#fff;border-radius:10px;padding:12px;border:1px solid var(--gray-200)">
+            <div style="font-size:11px;font-weight:700;color:var(--gray-600);margin-bottom:8px">مؤشرات الرضا — هذا الشهر</div>
+            <div class="prog-item"><div class="prog-label"><span>NPS</span><span>72</span></div><div class="prog-bar"><div class="prog-fill" style="width:72%;background:var(--blue)"></div></div></div>
+            <div class="prog-item"><div class="prog-label"><span>CSAT</span><span>89%</span></div><div class="prog-bar"><div class="prog-fill" style="width:89%;background:#22c55e"></div></div></div>
+            <div class="prog-item"><div class="prog-label"><span>معدل الاستجابة</span><span>78%</span></div><div class="prog-bar"><div class="prog-fill" style="width:78%;background:#06b6d4"></div></div></div>
+          </div>
+          <div style="background:rgba(26,109,181,.06);border-radius:10px;padding:12px;border:1px solid rgba(26,109,181,.15)">
+            <div style="font-size:11px;font-weight:700;color:var(--blue);margin-bottom:4px">🎯 إعادة الاستهداف الذكي</div>
+            <div style="font-size:12px;color:var(--gray-600)">940 عميل أبدوا اهتماماً بمنتج X — أرسل لهم حملة مخصصة الآن</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BIC -->
+    <div id="mod-bic" class="mod-detail">
+      <div class="md-text">
+        <div class="tag">BIC — Business Initiated Conversation</div>
+        <h3>انتقال سلس بين الأتمتة والتواصل البشري</h3>
+        <p>BIC يتيح فتح محادثات بين العملاء ووكلاء التواصل بسهولة ومرونة — المزيج الأمثل بين الذكاء الاصطناعي والإنسان في الوقت المناسب.</p>
+        <ul class="md-list">
+          <li>تمكين التواصل المباشر بين العميل والوكيل البشري</li>
+          <li>تحسين إدارة المحادثات الواردة والصادرة</li>
+          <li>انتقال سلس من المحادثة الآلية للبشرية مع الحفاظ على السياق</li>
+          <li>رفع جودة المتابعة وخدمة العملاء</li>
+          <li>توحيد تجربة التواصل ضمن منصة واحدة</li>
+        </ul>
+      </div>
+      <div class="md-visual">
+        <div class="mv-header" style="background:#059669"><span style="font-size:16px">🔗</span><span class="mv-title">BIC — رحلة التواصل</span></div>
+        <div class="mv-body">
+          <div class="flow-vis">
+            <div class="flow-step">
+              <div class="fs-dot">🤖</div>
+              <div><div class="fs-title">AI Agent يستقبل الطلب</div><div class="fs-sub">يفهم الطلب ويحاول حله تلقائياً</div><span class="fs-tag ft-ai">أتمتة</span></div>
+            </div>
+            <div class="flow-step">
+              <div class="fs-dot">📋</div>
+              <div><div class="fs-title">تجميع السياق الكامل</div><div class="fs-sub">BIC يجمع تاريخ المحادثة وبيانات العميل</div><span class="fs-tag ft-ai">أتمتة</span></div>
+            </div>
+            <div class="flow-step">
+              <div class="fs-dot human">👤</div>
+              <div><div class="fs-title">تحويل للوكيل البشري</div><div class="fs-sub">الوكيل يستلم بكل السياق — لا يبدأ من الصفر</div><span class="fs-tag ft-h">بشري</span></div>
+            </div>
+            <div class="flow-step">
+              <div class="fs-dot human" style="border-color:rgba(91,184,93,.4)">✅</div>
+              <div><div class="fs-title">حل سريع وتجربة سلسة</div><div class="fs-sub">العميل لا يشعر بأي انقطاع أو تكرار</div><span class="fs-tag ft-h">نتيجة</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTEGRATION -->
+<section id="integration" class="sec sec-alt">
+  <div class="container">
+    <div class="sec-head fu">
+      <div class="tag">التكامل مع الأنظمة</div>
+      <h2 class="h2">تكامل سلس مع <span class="b">كل أنظمتك</span></h2>
+      <p class="subtitle">منصة CX مصممة لتعمل مع ما لديك — لا تطلب منك تغيير أنظمتك الحالية.</p>
+    </div>
+    <div class="int-grid fu">
+      <div class="int-card"><div class="int-logo" style="background:#e8f2fb;color:var(--blue)">CRM</div><div><div class="int-name">أنظمة CRM</div><div class="int-cat">إدارة علاقات العملاء</div></div></div>
+      <div class="int-card"><div class="int-logo" style="background:#fff4ec;color:var(--orange)">ORD</div><div><div class="int-name">أنظمة الطلبات</div><div class="int-cat">إدارة ومتابعة الطلبات</div></div></div>
+      <div class="int-card"><div class="int-logo" style="background:#eaf7ea;color:var(--green)">PAY</div><div><div class="int-name">بوابات الدفع</div><div class="int-cat">مدى، Visa، Apple Pay</div></div></div>
+      <div class="int-card"><div class="int-logo" style="background:#f0ebff;color:#6c3dd5">SCH</div><div><div class="int-name">أنظمة الحجز</div><div class="int-cat">المواعيد والجدولة</div></div></div>
+      <div class="int-card"><div class="int-logo" style="background:#ecfeff;color:var(--cyan)">RPT</div><div><div class="int-name">أنظمة التقارير</div><div class="int-cat">BI والتحليلات</div></div></div>
+      <div class="int-card"><div class="int-logo" style="background:#fef9e7;color:#b7950b">ERP</div><div><div class="int-name">أنظمة ERP</div><div class="int-cat">تخطيط موارد المؤسسة</div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:28px" class="fu d1">
+      <div style="display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <div style="background:var(--blue-l);border:1px solid rgba(26,109,181,.2);border-radius:100px;padding:6px 16px;font-size:13px;font-weight:700;color:var(--blue)">REST API</div>
+        <div style="background:var(--blue-l);border:1px solid rgba(26,109,181,.2);border-radius:100px;padding:6px 16px;font-size:13px;font-weight:700;color:var(--blue)">Webhooks</div>
+        <div style="background:var(--blue-l);border:1px solid rgba(26,109,181,.2);border-radius:100px;padding:6px 16px;font-size:13px;font-weight:700;color:var(--blue)">Native Connectors</div>
+        <div style="background:var(--blue-l);border:1px solid rgba(26,109,181,.2);border-radius:100px;padding:6px 16px;font-size:13px;font-weight:700;color:var(--blue)">Middleware</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CX SUITE -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-head fu">
+      <div class="tag">لماذا CX Suite</div>
+      <h2 class="h2">كل ما تحتاجه لتجربة عملاء<br><span class="b">متكاملة ومقاسة</span></h2>
+    </div>
+    <div class="why-grid fu">
+      <div class="why-card"><div class="wc-icon">🤖</div><div class="wc-title">محادثات تنفّذ لا تُجيب فقط</div><div class="wc-desc">AI Agents تحول كل محادثة إلى قناة فعلية للبيع والحجز والطلب والدفع — لا مجرد ردود عامة.</div></div>
+      <div class="why-card"><div class="wc-icon">📢</div><div class="wc-title">تواصل مستمر واستباقي</div><div class="wc-desc">حملات ذكية، رسائل تفاعلية، ووكلاء دردشة مباشرة — كل ذلك من لوحة تحكم واحدة.</div></div>
+      <div class="why-card"><div class="wc-icon">📊</div><div class="wc-title">قياس حقيقي للتجربة</div><div class="wc-desc">مؤشرات NPS وCSTAT وCES مع إعادة استهداف ذكي بناءً على التفاعل والسلوك الفعلي.</div></div>
+      <div class="why-card"><div class="wc-icon">🔗</div><div class="wc-title">أتمتة + بشر في وقتهم</div><div class="wc-desc">BIC يضمن الانتقال السلس من الذكاء الاصطناعي للوكيل البشري مع الحفاظ الكامل على سياق العميل.</div></div>
+      <div class="why-card"><div class="wc-icon">🌐</div><div class="wc-title">Omnichannel حقيقي</div><div class="wc-desc">واتساب، ويب، تطبيق، email، SMS — تجربة موحدة من نقطة مركزية واحدة.</div></div>
+      <div class="why-card"><div class="wc-icon">🔌</div><div class="wc-title">تكامل مع أي نظام</div><div class="wc-desc">CRM، طلبات، حجز، دفع، تقارير — يعمل فوق ما لديك دون الحاجة لتغيير أنظمتك.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="cta-sec">
+  <div class="container cta-inner">
+    <div class="tag" style="background:rgba(26,109,181,.18);color:#7eb8f5;border-color:rgba(26,109,181,.35)">ابدأ اليوم</div>
+    <h2 class="cta-h">جاهز لتطوير تجربة<br><span>عملائك بالكامل؟</span></h2>
+    <p class="cta-sub">اطلب عرضاً توضيحياً لمنصة CX Suite واكتشف كيف تحوّل كل تفاعل مع عملائك إلى تجربة ذكية ومقاسة.</p>
+    <div class="cta-btns">
+      <a class="btn-cta" href="https://alkhwarizmi.ai" target="_blank">اطلب عرضاً توضيحياً ←</a>
+      <a class="btn-cta-g" href="https://alkhwarizmi.ai" target="_blank">تحدث مع فريقنا</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p style="margin-bottom:6px"><a href="https://alkhwarizmi.ai">الخوارزمي</a> — CX Suite · AI Agents · Messaging Platform · Experience Management · BIC</p>
+    <p style="font-size:12px;color:rgba(255,255,255,.2)">© 2026 الخوارزمي. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
