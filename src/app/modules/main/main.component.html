@@ -1,14 +1,14 @@
 ﻿<!-- ═══════════════════ NAVBAR ═══════════════════ -->
 <nav class="navbar" id="navbar">
   <ul class="nav-links">
-    <li><a href="#runtime">بيئة التشغيل</a></li>
-    <li><a href="#products">المنتجات</a></li>
-    <li><a href="#integrations">التكاملات</a></li>
-    <li><a href="#governance">حوكمة الذكاء الاصطناعي</a></li>
-    <li><a href="#partners">شركاؤنا</a></li>
-    <li><a class="nav-cta" href="#contact">اطلب عرضاً</a></li>
+    <li><a href="#runtime" (click)="scrollToSection($event, 'runtime')">بيئة التشغيل</a></li>
+    <li><a href="#products" (click)="scrollToSection($event, 'products')">المنتجات</a></li>
+    <li><a href="#governance" (click)="scrollToSection($event, 'governance')">حوكمة الذكاء الاصطناعي</a></li>
+    <li><a href="#integrations" (click)="scrollToSection($event, 'integrations')">التكاملات</a></li>
+    <li><a href="#partners" (click)="scrollToSection($event, 'partners')">شركاؤنا</a></li>
+    <li><a class="nav-cta" href="#contact" (click)="scrollToSection($event, 'contact')">اطلب عرضاً</a></li>
   </ul>
-  <a class="nav-logo" href="#hero">
+  <a class="nav-logo" href="#hero" (click)="scrollToSection($event, 'hero')">
     <div class="nav-logo-mark">خ</div>
     <span class="nav-logo-text">الخوارزمي<span>.ai</span></span>
   </a>
@@ -32,8 +32,8 @@
           حوّل خدمة العملاء والمبيعات والتشغيل إلى تجربة أسرع وأذكى، بوكلاء AI يفهمون سياق عملك، ويتكاملون مع أنظمتك، ويلتزمون بالسياسات والصلاحيات، ويقدمون نتائج قابلة للقياس من اليوم الأول.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="#contact">اطلب عرضاً توضيحياً</a>
-          <a class="btn-secondary" href="#products">استكشف المنتجات</a>
+          <a class="btn-primary" href="#contact" (click)="scrollToSection($event, 'contact')">اطلب عرضاً توضيحياً</a>
+          <a class="btn-secondary" href="#products" (click)="scrollToSection($event, 'products')">استكشف المنتجات</a>
         </div>
       </div>
       <div>
@@ -289,49 +289,49 @@
       <p class="sec-sub">كل منتج مصمم لقطاع محدد، ويعمل وحده أو ضمن المنظومة الكاملة للخوارزمي</p>
     </div>
     <div class="products-grid fade-up">
-      <a class="product-card" href="#ai-clinic">
+      <a class="product-card" [attr.href]="productDomainLinks['clinic']" target="_blank">
         <div class="product-icon">🏥</div>
         <div class="product-sector">Healthcare</div>
         <div class="product-name">AI Clinic</div>
         <div class="product-desc">طبقة تشغيلية لإدارة رحلة المريض بالكامل — من الحجز حتى المتابعة بعد الخروج، مع تكامل HIS/EMR</div>
         <div class="product-link">اكتشف المزيد</div>
       </a>
-      <a class="product-card" href="#education">
+      <a class="product-card" [attr.href]="productDomainLinks['education']" target="_blank">
         <div class="product-icon">🎓</div>
         <div class="product-sector">Education</div>
         <div class="product-name">SchoolChat + LMS</div>
         <div class="product-desc">منظومة تعليمية ذكية: SchoolChat للمدارس وAI-First LMS وUniChat للجامعات</div>
         <div class="product-link">اكتشف المزيد</div>
       </a>
-      <a class="product-card" href="#foodagent">
+      <a class="product-card" [attr.href]="productDomainLinks['matam']" target="_blank">
         <div class="product-icon">🍽️</div>
         <div class="product-sector">F&B</div>
         <div class="product-name">FoodAgent</div>
         <div class="product-desc">وكيل ذكي يحول كل محادثة واتساب إلى طلب مباشر — مع قنوات ويب وجوال متكاملة</div>
         <div class="product-link">اكتشف المزيد</div>
       </a>
-      <a class="product-card" href="#cx">
+      <a class="product-card" [attr.href]="productDomainLinks['cx']" target="_blank">
         <div class="product-icon">📞</div>
         <div class="product-sector">CX</div>
         <div class="product-name">CX Suite</div>
         <div class="product-desc">منصة موحدة لإدارة تجربة العملاء: AI Agents + Messaging Platform + Experience Management</div>
         <div class="product-link">اكتشف المزيد</div>
       </a>
-      <a class="product-card" href="#kax">
+      <a class="product-card" [attr.href]="productDomainLinks['kax']" target="_blank">
         <div class="product-icon">🎯</div>
         <div class="product-sector">Growth</div>
         <div class="product-name">KAX & Lead Management</div>
         <div class="product-desc">منظومة التوعية وإدارة العملاء المحتملين من أول تفاعل حتى التحويل الفعلي</div>
         <div class="product-link">اكتشف المزيد</div>
       </a>
-      <a class="product-card" href="#vocal">
+      <a class="product-card" [attr.href]="productDomainLinks['voicebot']" target="_blank">
         <div class="product-icon">🎙️</div>
         <div class="product-sector">Voice AI</div>
         <div class="product-name">Vocal Arabia</div>
         <div class="product-desc">منصة الذكاء الاصطناعي للواجهات الصوتية بالعربية — STT وTTS وVoice Bot في بيئة واحدة</div>
         <div class="product-link">اكتشف المزيد</div>
       </a>
-      <a class="product-card" href="#contact" style="background:rgba(91,184,93,.04); border-color:rgba(91,184,93,.2);">
+      <a class="product-card" [attr.href]="productDomainLinks['automation']" target="_blank" style="background:rgba(91,184,93,.04); border-color:rgba(91,184,93,.2);">
         <div class="product-icon" style="background:rgba(91,184,93,.12);">⚙️</div>
         <div class="product-sector">Platform</div>
         <div class="product-name">AI Automation Platform</div>

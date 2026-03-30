@@ -23,7 +23,7 @@ body {
 }
 
 .theApp-body { padding: calc(var(--nav-h) + 24px) 0 80px; }
-.container { max-width: 1200px; margin: 0 auto; padding: 12px 24px; }
+.container { max-width: 1200px; margin: 0 auto; padding: 24px 24px; }
 .pt-xl { padding-top: 56px; }
 
 .nav {
@@ -198,6 +198,7 @@ body {
 
 .platform-combined,
 .customer-engagement,
+.mobile-web-sales,
 .menu-engineering,
 .order-management,
 .smart-analytics,
@@ -214,12 +215,28 @@ body {
 }
 
 .customer-engagement,
+.mobile-web-sales,
 .order-management,
 .roi-section {
   background: linear-gradient(180deg, #f9fbfc, #ffffff);
   border: 1px solid var(--line);
   border-radius: 20px;
   padding: 28px;
+}
+
+.sales-highlight-card {
+  background: linear-gradient(135deg, rgba(103, 202, 21, .1), rgba(240, 120, 0, .08));
+  border: 1px solid #dbe3d6;
+  border-radius: 16px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+
+.sales-highlight-card p {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.95;
+  font-size: 16px;
 }
 
 .platform-big-card {
@@ -370,7 +387,7 @@ body {
   .hero-section { margin: 0 8px; }
   .container { padding: 0 16px; }
   .hero-grid, .cards-grid, .stats, .roi-grid { grid-template-columns: 1fr; }
-  .hero-container, .platform-big-card, .platform-combined, .customer-engagement, .menu-engineering, .order-management, .smart-analytics, .roi-section { padding: 20px; }
+  .hero-container, .platform-big-card, .platform-combined, .customer-engagement, .mobile-web-sales, .menu-engineering, .order-management, .smart-analytics, .roi-section { padding: 20px; }
 }
 
 footer {
