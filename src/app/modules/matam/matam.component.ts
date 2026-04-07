@@ -48,4 +48,14 @@ export class MatamComponent implements OnInit, AfterViewInit, OnDestroy {
       behavior: 'smooth'
     });
   }
+
+  handleImageError(event: Event, fallbackSrc: string): void {
+    const image = event.target as HTMLImageElement | null;
+    if (!image || image.dataset['fallbackApplied'] === 'true') {
+      return;
+    }
+
+    image.dataset['fallbackApplied'] = 'true';
+    image.src = fallbackSrc;
+  }
 }

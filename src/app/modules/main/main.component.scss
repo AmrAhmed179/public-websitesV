@@ -254,7 +254,7 @@ section { scroll-margin-top: var(--nav-h); }
   width: max-content; height: 56px;
 }
 .clients-marquee:hover { animation-play-state: paused; }
-@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-30%)} }
 
 .client-logo {
   height: 56px; flex-shrink: 0;
@@ -280,6 +280,7 @@ section { scroll-margin-top: var(--nav-h); }
   box-shadow: 0 6px 20px rgba(0,0,0,.12);
 }
 .client-logo-svg svg { display: block; height: 56px; width: auto; }
+.client-logo-svg img { display: block; height: 56px; width: auto; object-fit: contain; }
 
 /* ─── SECTION HEADER ─── */
 .sec-header { text-align: center; margin-bottom: 60px; }

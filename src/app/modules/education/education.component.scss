@@ -45,7 +45,7 @@ body{font-family:var(--font-b);background:var(--white);color:var(--gray-800);ove
 }
 .nav-name{font-family:var(--font-d);font-weight:700;font-size:17px;color:var(--black)}
 .nav-name span{color:var(--green)}
-.nav-tabs{display:flex;gap:4px;align-items:center}
+.nav-tabs{display:flex;gap:4px;align-items:center ;list-style:none}
 .nav-tab{
   font-family:var(--font-b);font-size:13px;font-weight:500;
   color:var(--gray-600);text-decoration:none;

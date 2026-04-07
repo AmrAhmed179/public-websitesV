@@ -27,6 +27,6 @@ export class DomainService {
 
   resolveRoute(hostname: string = window.location.hostname): DomainRoute {
     const normalizedHost = hostname.toLowerCase();
-    return this.domainRouteMap[normalizedHost] ?? 'matam';
+    return this.domainRouteMap[normalizedHost] ?? 'main';
   }
 }
