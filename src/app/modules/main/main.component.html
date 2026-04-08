@@ -1,12 +1,12 @@
 <!-- ═══════════════════ NAVBAR ═══════════════════ -->
 <nav class="navbar" id="navbar">
   <ul class="nav-links">
-    <li><a href="#runtime" (click)="scrollToSection($event, 'runtime')">بيئة التشغيل</a></li>
-    <li><a href="#products" (click)="scrollToSection($event, 'products')">المنتجات</a></li>
-    <li><a href="#governance" (click)="scrollToSection($event, 'governance')">حوكمة الذكاء الاصطناعي</a></li>
-    <li><a href="#integrations" (click)="scrollToSection($event, 'integrations')">التكاملات</a></li>
-    <li><a href="#partners" (click)="scrollToSection($event, 'partners')">شركاؤنا</a></li>
-    <li><a class="nav-cta" href="#contact" (click)="scrollToSection($event, 'contact')">اطلب عرضاً</a></li>
+    <li><a href="#runtime" [class.active]="activeSection === 'runtime'" (click)="scrollToSection($event, 'runtime')">بيئة التشغيل</a></li>
+    <li><a href="#products" [class.active]="activeSection === 'products'" (click)="scrollToSection($event, 'products')">المنتجات</a></li>
+    <li><a href="#governance" [class.active]="activeSection === 'governance'" (click)="scrollToSection($event, 'governance')">حوكمة الذكاء الاصطناعي</a></li>
+    <li><a href="#integrations" [class.active]="activeSection === 'integrations'" (click)="scrollToSection($event, 'integrations')">التكاملات</a></li>
+    <li><a href="#partners" [class.active]="activeSection === 'partners'" (click)="scrollToSection($event, 'partners')">شركاؤنا</a></li>
+    <li><a class="nav-cta" href="#contact" [class.active]="activeSection === 'contact'" (click)="scrollToSection($event, 'contact')">اطلب عرضاً</a></li>
   </ul>
   <a class="nav-brand" href="#top" (click)="scrollToSection($event, 'top')">
     <img class="header-logo-image" src="/assets/images/alk-logo.ico" alt="Alkhwarizmi logo">
@@ -85,17 +85,6 @@
       <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-07.jpeg" alt="Client logo 7" loading="lazy"></div>
       <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-08.jpeg" alt="Client logo 8" loading="lazy"></div>
       <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-09.jpeg" alt="Client logo 9" loading="lazy"></div>
-
-      <!-- Duplicate set for seamless loop -->
-      <!-- <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-01.jpeg" alt="Client logo 1" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-02.jpeg" alt="Client logo 2" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-03.jpeg" alt="Client logo 3" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-04.jpeg" alt="Client logo 4" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-05.jpeg" alt="Client logo 5" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-06.jpeg" alt="Client logo 6" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-07.jpeg" alt="Client logo 7" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-08.jpeg" alt="Client logo 8" loading="lazy"></div>
-      <div class="client-logo-svg"><img src="/assets/images/client-logos/logo-09.jpeg" alt="Client logo 9" loading="lazy"></div> -->
 
     </div>
   </div>

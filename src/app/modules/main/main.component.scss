@@ -88,6 +88,7 @@ body {
   transition: background .2s, transform .15s !important;
 }
 .nav-cta:hover { background: var(--green-dark) !important; transform: translateY(-1px); }
+.nav-cta.active { box-shadow: 0 0 0 2px rgba(91,184,93,.28); }
 
 /* ─── SECTION BASE ─── */
 section { scroll-margin-top: var(--nav-h); }
@@ -250,11 +251,11 @@ section { scroll-margin-top: var(--nav-h); }
 
 .clients-marquee {
   display: flex; gap: 16px; align-items: center;
-  animation: marquee 45s linear infinite;
-  width: max-content; height: 56px;
+  animation: marquee 1s linear infinite;
+   height: 56px;flex-shrink: 0;
 }
 .clients-marquee:hover { animation-play-state: paused; }
-@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-30%)} }
+@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
 
 .client-logo {
   height: 56px; flex-shrink: 0;
