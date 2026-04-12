@@ -26,23 +26,23 @@
       ثلاثة منتجات متكاملة تخدم المدارس والجامعات — من التواصل اليومي مع أولياء الأمور، إلى إدارة التعلم الذكي، إلى خدمات الطلاب الجامعيين عبر واتساب.
     </p>
     <div class="hero-actions">
-      <a class="btn-p" href="#cta">اطلب عرضاً توضيحياً</a>
-      <a class="btn-s" href="#schoolchat">استكشف المنتجات</a>
+      <a class="btn-p" href="#cta" (click)="scrollToSection($event, 'cta')">اطلب عرضاً توضيحياً</a>
+      <a class="btn-s" href="#schoolchat" (click)="scrollToSection($event, 'schoolchat')">استكشف المنتجات</a>
     </div>
 
     <!-- 3 product pills -->
     <div class="hero-switcher">
-      <a class="switcher-pill active" href="#schoolchat">
+      <a class="switcher-pill active" href="#schoolchat" (click)="scrollToSection($event, 'schoolchat')">
         <div class="pill-icon">
           <img src="/assets/images/education-logos/schoolchat-logo.png" alt="SchoolChat logo">
         </div>
       </a>
-      <a class="switcher-pill" href="#lms">
+      <a class="switcher-pill" href="#lms" (click)="scrollToSection($event, 'lms')">
         <div class="pill-icon">
           <img src="/assets/images/education-logos/lms-logo.jpeg" alt="AI-First LMS logo">
         </div>
       </a>
-      <a class="switcher-pill" href="#unichat">
+      <a class="switcher-pill" href="#unichat" (click)="scrollToSection($event, 'unichat')">
         <div class="pill-icon">
           <img src="/assets/images/education-logos/unichat-logo.jpeg" alt="UniChat logo">
         </div>
