@@ -140,10 +140,10 @@ body{font-family:var(--font-b);background:var(--white);color:var(--gray-800);ove
   display:flex;gap:12px;justify-content:center;flex-wrap:wrap;
 }
 .switcher-pill{
-  display:flex;align-items:center;gap:10px;
+  display:flex;align-items:center;justify-content:center;gap:0;
   background:rgba(255,255,255,.08);
   border:1.5px solid rgba(255,255,255,.15);
-  border-radius:12px;padding:14px 22px;
+  border-radius:14px;padding:14px;
   cursor:pointer;transition:all .25s;text-decoration:none;
 }
 .switcher-pill:hover,.switcher-pill.active{
@@ -152,7 +152,25 @@ body{font-family:var(--font-b);background:var(--white);color:var(--gray-800);ove
   transform:translateY(-3px);
   box-shadow:0 8px 24px rgba(0,0,0,.2);
 }
-.pill-icon{font-size:24px}
+.pill-icon{
+  width:210px;
+  height:108px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  background:#fff;
+  border-radius:10px;
+  padding:12px 16px;
+}
+.pill-icon img{
+  max-width:100%;
+  max-height:100%;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  display:block;
+}
 .pill-name{font-family:var(--font-d);font-weight:700;font-size:15px;color:#fff}
 .pill-sub{font-size:11px;color:rgba(255,255,255,.5);margin-top:2px}
 
@@ -188,6 +206,59 @@ body{font-family:var(--font-b);background:var(--white);color:var(--gray-800);ove
 
 /* ── SCHOOLCHAT FEATURES ── */
 #schoolchat{background:var(--white)}
+
+.schoolchat-clients{
+  margin:-10px auto 42px;
+  max-width:1040px;
+  padding:18px;
+  border:1px solid var(--gray-200);
+  border-radius:16px;
+  background:linear-gradient(180deg,#ffffff 0%, #fbfcfb 100%);
+}
+.schoolchat-clients-title{
+  font-size:14px;
+  font-weight:700;
+  color:var(--gray-600);
+  text-align:center;
+  margin-bottom:16px;
+}
+.schoolchat-clients-grid{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.schoolchat-client-logo{
+  width:230px;
+  height:96px;
+  border:1px solid var(--gray-200);
+  border-radius:12px;
+  background:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 14px;
+  box-shadow:0 1px 4px rgba(17,20,16,.05);
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.schoolchat-client-logo img{
+  width:auto;
+  height:auto;
+  max-width:90%;
+  max-height:76%;
+  object-fit:contain;
+  display:block;
+  transition:transform .25s ease;
+}
+.schoolchat-client-logo:hover{
+  transform:translateY(-2px);
+  border-color:rgba(91,184,93,.45);
+  box-shadow:0 8px 20px rgba(17,20,16,.12);
+}
+.schoolchat-client-logo:hover img{
+  transform:scale(1.70);
+}
 
 .features-nav{
   display:flex;gap:12px;flex-wrap:wrap;margin-bottom:48px;justify-content:center;
@@ -501,7 +572,12 @@ footer a:hover{text-decoration:underline}
   .nav-tabs{display:none}
   .container{padding:0 20px}
   .hero-switcher{gap:8px}
-  .switcher-pill{padding:10px 14px}
+  .switcher-pill{padding:10px}
+  .pill-icon{width:160px;height:84px;padding:10px 12px}
+  .schoolchat-clients{padding:14px}
+  .schoolchat-clients-grid{gap:10px}
+  .schoolchat-client-logo{width:calc(50% - 5px);height:84px;padding:8px 10px}
+  .schoolchat-client-logo img{max-width:92%;max-height:72%}
   .lms-features-grid{grid-template-columns:1fr}
   .mini-stats{grid-template-columns:1fr 1fr}
   .dash-grid{grid-template-columns:1fr}

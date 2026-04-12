@@ -251,7 +251,7 @@ section { scroll-margin-top: var(--nav-h); }
 
 .clients-marquee {
   display: flex; gap: 16px; align-items: center;
-  animation: marquee 1s linear infinite;
+  animation: marquee 10s linear infinite;
    height: 56px;flex-shrink: 0;
 }
 .clients-marquee:hover { animation-play-state: paused; }
